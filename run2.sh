@@ -14,7 +14,15 @@ then
     DVB="true"
 fi
 
-ruby mkChConvTable.rb --scan -d Output $HOME/raspirec/json/[BC]*.json
+n=`ls -1 Json/*.json | wc -l`
+if [ $n -gt 0 ]
+then
+    JSON="Json/[BC]*.json"
+else
+    JSON="$HOME/raspirec/json/[BC]*.json"
+fi
+
+ruby mkChConvTable.rb --scan -d Output $JSON
 
 if [ "$DVB" = "true" ] 
 then

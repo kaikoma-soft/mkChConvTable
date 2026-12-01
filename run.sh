@@ -12,7 +12,7 @@ else
 fi
 echo "$PROG $Opt"
     
-for ch in BS15_0 CS4 CS2
+for ch in BS15_0 BS5_1 CS4 CS2
 do
     if [ ! -f Json/${ch}.json ]
     then

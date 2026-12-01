@@ -55,7 +55,7 @@ ISDB_T_FREQ_CONV_TABLE    isdb_t_conv_table[] = {
     { BS_19, CHTYPE_SATELLITE, 2, "243"},  /* J SPORTS 2 */
     { BS_19, CHTYPE_SATELLITE, 3, "244"},  /* J SPORTS 3 */
     { BS_21, CHTYPE_SATELLITE, 0, "252"},  /* WOWOWプラス */
-    { BS_21, CHTYPE_SATELLITE, 1, "255"},  /* 日本映画専門ch */
+    { BS_21, CHTYPE_SATELLITE, 1, "255"},  /* 時代劇専門ch */
     { BS_21, CHTYPE_SATELLITE, 2, "234"},  /* グリーンチャンネル */
     { BS_23, CHTYPE_SATELLITE, 0, "256"},  /* ディズニーch */
     { BS_23, CHTYPE_SATELLITE, 1, "265"},  /* BSよしもと */
@@ -79,8 +79,8 @@ ISDB_T_FREQ_CONV_TABLE    isdb_t_conv_table[] = {
     { CS_02, CHTYPE_SATELLITE, 0, "299" },  /* テレ朝チャンネル2 */
     { CS_02, CHTYPE_SATELLITE, 0, "339" },  /* ディズニージュニア */
     { CS_04, CHTYPE_SATELLITE, 0, "250" },  /* スカイA */
-    { CS_04, CHTYPE_SATELLITE, 0, "292" },  /* 時代劇専門ch */
-    { CS_04, CHTYPE_SATELLITE, 0, "301" },  /* エンタメ〜テレ */
+    { CS_04, CHTYPE_SATELLITE, 0, "292" },  /* 日本映画専門ch */
+    { CS_04, CHTYPE_SATELLITE, 0, "301" },  /* メ〜テレNEXT */
     { CS_04, CHTYPE_SATELLITE, 0, "323" },  /* MTV */
     { CS_06, CHTYPE_SATELLITE, 0, "294" },  /* ホームドラマCH */
     { CS_06, CHTYPE_SATELLITE, 0, "324" },  /* ミュージック・エア */
@@ -94,6 +94,7 @@ ISDB_T_FREQ_CONV_TABLE    isdb_t_conv_table[] = {
     { CS_08, CHTYPE_SATELLITE, 0, "318" },  /* Mnet */
     { CS_08, CHTYPE_SATELLITE, 0, "349" },  /* 日テレNEWS24 */
     { CS_08, CHTYPE_SATELLITE, 0, "55"  },  /* ショップチャンネル */
+    { CS_10, CHTYPE_SATELLITE, 0, "101" },  /* スカパー！インフォ */
     { CS_10, CHTYPE_SATELLITE, 0, "219" },  /* 衛星劇場 */
     { CS_10, CHTYPE_SATELLITE, 0, "317" },  /* KBS World */
     { CS_10, CHTYPE_SATELLITE, 0, "800" },  /* スポーツライブ＋ */
@@ -104,7 +105,7 @@ ISDB_T_FREQ_CONV_TABLE    isdb_t_conv_table[] = {
     { CS_12, CHTYPE_SATELLITE, 0, "343" },  /* ナショジオ */
     { CS_14, CHTYPE_SATELLITE, 0, "227" },  /* ザ・シネマ */
     { CS_14, CHTYPE_SATELLITE, 0, "293" },  /* ファミリー劇場 */
-    { CS_14, CHTYPE_SATELLITE, 0, "310" },  /* スーパー！ドラマTV */
+    { CS_14, CHTYPE_SATELLITE, 0, "310" },  /* V☆パラダイス */
     { CS_14, CHTYPE_SATELLITE, 0, "342" },  /* ヒストリーチャンネル */
     { CS_16, CHTYPE_SATELLITE, 0, "290" },  /* SKY STAGE */
     { CS_16, CHTYPE_SATELLITE, 0, "311" },  /* アクションチャンネル */
@@ -220,13 +221,14 @@ char *helpChList[] = {
 	"245 ch : J SPORTS 4",
 	"251 ch : BS釣りビジョン",
 	"252 ch : WOWOWプラス",
-	"255 ch : 日本映画専門ch",
+	"255 ch : 時代劇専門ch",
 	"256 ch : ディズニーch",
 	"260 ch : J：COM BS",
 	"265 ch : BSよしもと",
 	"531 ch : 放送大学ラジオ",
 	"",
 	" 55 ch : ショップチャンネル",
+	"101 ch : スカパー！インフォ",
 	"161 ch : QVC",
 	"218 ch : 東映チャンネル",
 	"219 ch : 衛星劇場",
@@ -238,7 +240,7 @@ char *helpChList[] = {
 	"257 ch : 日テレジータス",
 	"262 ch : ゴルフネットワーク",
 	"290 ch : SKY STAGE",
-	"292 ch : 時代劇専門ch",
+	"292 ch : 日本映画専門ch",
 	"293 ch : ファミリー劇場",
 	"294 ch : ホームドラマCH",
 	"295 ch : MONDO TV",
@@ -247,12 +249,12 @@ char *helpChList[] = {
 	"298 ch : テレ朝チャンネル1",
 	"299 ch : テレ朝チャンネル2",
 	"300 ch : 日テレプラス",
-	"301 ch : エンタメ〜テレ",
+	"301 ch : メ〜テレNEXT",
 	"305 ch : チャンネル銀河",
 	"307 ch : フジテレビONE",
 	"308 ch : フジテレビTWO",
 	"309 ch : フジテレビNEXT",
-	"310 ch : スーパー！ドラマTV",
+	"310 ch : V☆パラダイス",
 	"311 ch : アクションチャンネル",
 	"312 ch : Dlife",
 	"314 ch : LaLaTV",
@@ -283,5 +285,5 @@ char *helpChList[] = {
 	NULL,
 };
 
-// created by mkChConvTable.rb (2025-10-01 12:11:00 +0900)
-// BS = 33, CS = 54
+// created by mkChConvTable.rb (2026-12-01 18:10:26 +0900)
+// BS = 32, CS = 55
